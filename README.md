@@ -2,7 +2,7 @@
 ꒰ა ♡ ໒꒱ **Il piccolo mondo di Lizmeo** ✧
 
 Pansexual  
-They/Them/Any · 14 anni · 13/10  
+They/Them/Any · 14 anni · 13/10 
 Potete chiamarmi Lizmeo oppure semplicemente Liz!
 
 **♡ Chi sono**
