@@ -22,7 +22,7 @@ Adoro *Le bizzarre avventure di JoJo*! Ho già visto tutte le stagioni disponibi
 
 Ho una grandissima ammirazione per Hirohiko Araki, sempre con tanto affetto e rispetto! ☆
 
-**♡ Coppie che mi piacciono (OTP)**
+**♡ Coppie che mi piacciono (OTP)
 
 Jonathan x Erina (JonaEri)  
 JotKak  
