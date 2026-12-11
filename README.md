@@ -11,7 +11,7 @@ Sono una persona gentile, premurosa e piuttosto sensibile. Mi piace stare in com
 
 Ho un debole per le persone che ricordano anche i piccoli dettagli che mi riguardano. Apprezzo i gesti sinceri, la comprensione e le amicizie genuine. Forse non sono sempre bravə a esprimere ciò che provo, ma tengo davvero tanto alle persone che fanno parte della mia vita. ♡
 
-**꒰ა Le mie cose preferite ໒꒱**
+**꒰ა Le mie cose preferite ໒꒱*
 
 Milo, arachidi, durian e burro.  
 Mi piacciono le piccole attenzioni e le persone che si ricordano delle mie preferenze. Tengo molto alle mie amicizie e apprezzo chi sa esserci con sincerità.
